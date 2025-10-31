@@ -47,6 +47,8 @@
 
   let cor = document.getElementById('cor');
 
+  let resultado = document.getElementById('resultado');
+
   /**
    * O JS ao abrir uma página mapeia toda a página de internet e transforma
    * tudo em variaveis ramificadas (Objetos)
@@ -56,9 +58,14 @@
    */
   document.title = "Troquei o title da página com JS!"
 
+
+  console.error(resultado.innerHTML)
+
   function calcularIdade() {
     let idade = ano - nascimento.value;
-    console.log(`Você nasceu em ${nascimento.value}, estamos em ${ano}, então você tem ${idade}!`)
+    let textoResultado = `Você nasceu em ${nascimento.value}, estamos em ${ano}, então você tem ${idade}!`
+    console.log(textoResultado)
+    resultado.innerHTML = textoResultado
   }
 
   function trocarCorPagina() {
